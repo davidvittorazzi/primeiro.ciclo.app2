@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Ciclo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            font-family: 'Inter', sans-serif;
+        }
+        .tela {
+            display: none; 
+            flex-direction: column;
+            min-height: 100vh; 
+            animation: surgir 0.3s ease-in-out; 
+        }
+        .tela.ativa {
+            display: flex; 
+        }
+        @keyframes surgir {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="max-w-md mx-auto bg-white shadow-2xl">
+
+        <div id="tela-inicio" class="tela ativa">
+            <header class="p-6 bg-cor-vermelho-100 text-cor-vermelho-800 rounded-t-lg">
+                <h1 class="text-3xl font-bold text-center">Meu Primeiro Ciclo</h1>
+                <p class="text-center text-cor-vermelho-700 mt-2">Um guia para sua primeira menstruação</p>
+            </header>
+            
+            <main class="flex-grow p-6 space-y-4">
+                
+                <button onclick="mostrarTela('tela-modulo-1')" class="w-full bg-cor-vermelho-50 text-cor-vermelho-800 p-5 rounded-xl shadow-md flex items-center gap-4 transition-all hover:bg-cor-vermelho-100 active:scale-95">
+                    <span class="text-3xl">🩸</span>
+                    <span class="text-lg font-semibold text-left">O Ciclo sem Mistério</span>
+                </button>
+
+                <button onclick="mostrarTela('tela-modulo-2')" class="w-full bg-cor-magenta-50 text-cor-magenta-800 p-5 rounded-xl shadow-md flex items-center gap-4 transition-all hover:bg-cor-magenta-100 active:scale-95">
+                    <span class="text-3xl">💪</span>
+                    <span class="text-lg font-semibold text-left">Bem-Estar e Emoções</span>
+                </button>
+
+                <button onclick="mostrarTela('tela-modulo-3')" class="w-full bg-cor-rosa-50 text-cor-rosa-800 p-5 rounded-xl shadow-md flex items-center gap-4 transition-all hover:bg-cor-rosa-100 active:scale-95">
+                    <span class="text-3xl">🧺</span>
+                    <span class="text-lg font-semibold text-left">Cuidados Práticos e Higiene</span>
+                </button>
+
+                <button onclick="mostrarTela('tela-modulo-4')" class="w-full bg-cor-verde-50 text-cor-verde-800 p-5 rounded-xl shadow-md flex items-center gap-4 transition-all hover:bg-cor-verde-100 active:scale-95">
+                    <span class="text-3xl">💘</span>
+                    <span class="text-lg font-semibold text-left">Sexualidade e Prevenção</span>
+                </button>
+
+                <button onclick="mostrarTela('tela-modulo-5')" class="w-full bg-cor-laranja-50 text-cor-laranja-800 p-5 rounded-xl shadow-md flex items-center gap-4 transition-all hover:bg-cor-laranja-100 active:scale-95">
+                    <span class="text-3xl">✅</span>
+                    <span class="text-lg font-semibold text-left">Onde Buscar Ajuda</span>
+                </button>
+
+            </main>
+        </div>
+
+        <div id="tela-modulo-1" class="tela">
+            <header class="p-4 bg-cor-vermelho-100 text-cor-vermelho-800 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                <div class="w-10"> 
+                    <button onclick="mostrarTela('tela-inicio')" class="p-2 rounded-full hover:bg-cor-vermelho-200 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <h2 class="text-xl font-bold text-center">O Ciclo sem Mistério</h2>
+                
+                <div class="w-10"></div> 
+            </header>
+            
+            <main class="flex-grow p-6 space-y-6 overflow-y-auto bg-gray-50">
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-vermelho-100">
+                    <h3 class="p-4 bg-cor-vermelho-50 text-cor-vermelho-800 font-bold text-lg">O que é o Ciclo?</h3>
+                    <p class="p-4 text-gray-700 leading-relaxed">O ciclo menstrual começa no primeiro dia da sua menstruação e vai até o dia anterior à próxima. Seu corpo se prepara para uma possível gravidez a cada mês. Se ela não acontece, ele 'limpa a casa' e o sangramento vem. <br><br> <strong>Duração Normal:</strong> 21 a 35 dias.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-vermelho-100">
+                    <div class="p-4 border-b">
+                        <h3 class="font-bold text-lg text-cor-vermelho-800">Fase 1: Menstruação</h3>
+                        <p class="mt-2 text-gray-700">É a descamação da camada interna do seu útero (endométrio). <br> <strong>Dica:</strong> Não é sangue 'sujo'! É apenas um tecido que seu corpo não precisava mais. A duração costuma ser de 3 a 7 dias.</p>
+                    </div>
+                    <div class="p-4 border-b">
+                        <h3 class="font-bold text-lg text-cor-vermelho-800">Fase 2: Folicular (Pré-Ovulação)</h3>
+                        <p class="mt-2 text-gray-700">Seu corpo está produzindo estrogênio e preparando um óvulo. Muitas vezes você se sente com mais energia, disposta e com mais foco.</p>
+                    </div>
+                    <div class="p-4 border-b">
+                        <h3 class="font-bold text-lg text-cor-vermelho-800">Fase 3: Ovulação</h3>
+                        <p class="mt-2 text-gray-700">O óvulo é liberado. É o "ápice" do seu ciclo, e você pode notar um muco vaginal mais transparente e elástico neste período.</p>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-cor-vermelho-800">Fase 4: Lútea (Pré-Menstrual)</h3>
+                        <p class="mt-2 text-gray-700">O hormônio progesterona domina aqui. É normal sentir mais sono, inchaço e algumas mudanças de humor (TPM). Seu corpo está guardando energia.</p>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 rounded-lg border-l-4 border-red-500 p-4 shadow">
+                    <h3 class="font-bold text-lg text-red-800">🚨 Sinais de Alerta (Quando procurar o Enfermeiro?)</h3>
+                    <ul class="mt-3 list-disc list-inside space-y-2 text-red-700">
+                        <li><strong>Fluxo Muito Forte:</strong> Precisa trocar absorvente de hora em hora por mais de 4 horas seguidas.</li>
+                        <li><strong>Dor Incapacitante:</strong> Cólica que não passa com remédio ou te impede de ir à aula/trabalho, ou que te faz vomitar.</li>
+                        <li><strong>Ciclos Extremos:</strong> Ciclo com menos de 21 dias ou mais de 35 dias, de forma persistente.</li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+
+        <div id="tela-modulo-2" class="tela">
+            <header class="p-4 bg-cor-magenta-100 text-cor-magenta-800 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                <div class="w-10"> 
+                    <button onclick="mostrarTela('tela-inicio')" class="p-2 rounded-full hover:bg-cor-magenta-200 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <h2 class="text-xl font-bold text-center">Bem-Estar e Emoções</h2>
+                
+                <div class="w-10"></div> 
+            </header>
+            
+            <main class="flex-grow p-6 space-y-6 overflow-y-auto bg-gray-50">
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-magenta-100">
+                    <h3 class="p-4 bg-cor-magenta-50 text-cor-magenta-800 font-bold text-lg">Cólicas: O Que Alivia?</h3>
+                    <ul class="p-4 text-gray-700 space-y-3">
+                        <li><strong>🔥 Calor:</strong> Use bolsa de água quente na barriga/costas. Ajuda a relaxar os músculos do útero.</li>
+                        <li><strong>💊 Remédio:</strong> Tome o analgésico no início do incômodo (não espere a dor ficar insuportável). Converse com o enfermeiro sobre qual é o mais indicado.</li>
+                        <li><strong>🧘‍♀️ Movimento:</strong> Alongamentos suaves e caminhadas leves podem ajudar a relaxar.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-magenta-100">
+                    <h3 class="p-4 bg-cor-magenta-50 text-cor-magenta-800 font-bold text-lg">TPM vs. TDPM (Transtorno Disfórico Pré-Menstrual)</h3>
+                    <p class="p-4 text-gray-700 leading-relaxed">É normal sentir-se diferente (irritada, cansada) antes da menstruação. Se as emoções ou a ansiedade forem tão fortes que atrapalham seus estudos ou sua vida social, chame isso de TDPM. Nesses casos, converse com o enfermeiro ou um psicólogo.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-magenta-100">
+                    <h3 class="p-4 bg-cor-magenta-50 text-cor-magenta-800 font-bold text-lg">Nutrição e Seu Humor</h3>
+                    <ul class="p-4 text-gray-700 space-y-3">
+                        <li><strong>Beba Água:</strong> Ajuda a reduzir o inchaço e a retenção de líquido da fase pré-menstrual.</li>
+                        <li><strong>Coma Ferro:</strong> Durante o fluxo, alimentos ricos em ferro (carne, legumes escuros) ajudam a repor o que foi perdido e evitam a fraqueza.</li>
+                        <li><strong>Reduza o Sal:</strong> Menos sal ajuda a reduzir o inchaço.</li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+
+        <div id="tela-modulo-3" class="tela">
+            <header class="p-4 bg-cor-rosa-100 text-cor-rosa-800 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                <div class="w-10"> 
+                    <button onclick="mostrarTela('tela-inicio')" class="p-2 rounded-full hover:bg-cor-rosa-200 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <h2 class="text-xl font-bold text-center">Cuidados Práticos e Higiene</h2>
+                
+                <div class="w-10"></div> 
+            </header>
+            
+            <main class="flex-grow p-6 space-y-6 overflow-y-auto bg-gray-50">
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-rosa-100">
+                    <h3 class="p-4 bg-cor-rosa-50 text-cor-rosa-800 font-bold text-lg">Higiene Íntima Correta</h3>
+                    <ul class="p-4 text-gray-700 space-y-3">
+                        <li><strong>Como lavar:</strong> Sempre de frente para trás. Use água e sabão neutro (ou sabonete íntimo) somente na parte externa.</li>
+                        <li><strong>O quê evitar:</strong> Nunca lave o canal vaginal por dentro (ele se limpa sozinho!).</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-rosa-100">
+                    <h3 class="p-4 bg-cor-rosa-50 text-cor-rosa-800 font-bold text-lg">Frequência de Troca</h3>
+                    <p class="p-4 text-gray-700 leading-relaxed"><strong>Regra de Ouro:</strong> Trocar absorvente (externo) a cada 3 a 4 horas, mesmo com pouco fluxo. Trocar a tempo evita odores e ajuda a manter a pele saudável.</p>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-rosa-100">
+                    <h3 class="p-4 bg-cor-rosa-50 text-cor-rosa-800 font-bold text-lg">Card de Produto: EcoAbsorvente de Pano</h3>
+                    <div class="p-4 text-gray-700 space-y-3">
+                        <p><strong>Vantagens:</strong> Sustentável, econômico a longo prazo e muito confortável.</p>
+                        <p><strong>Atenção:</strong> A lavagem correta é crucial para a sua saúde! Lave-o à mão após o uso, seque-o totalmente ao sol e guarde-o em um local arejado.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-rosa-100">
+                    <h3 class="p-4 bg-cor-rosa-50 text-cor-rosa-800 font-bold text-lg">Descarte Consciente</h3>
+                    <ul class="p-4 text-gray-700 space-y-3">
+                        <li><strong>Onde Jogar:</strong> No lixo comum. Sempre embrulhe o produto usado em papel higiênico ou na embalagem original antes de descartar.</li>
+                        <li><strong>Nunca</strong> jogue absorvente, papel higiênico ou outros produtos no vaso sanitário.</li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+
+        <div id="tela-modulo-4" class="tela">
+            <header class="p-4 bg-cor-verde-100 text-cor-verde-800 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                <div class="w-10"> 
+                    <button onclick="mostrarTela('tela-inicio')" class="p-2 rounded-full hover:bg-cor-verde-200 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <h2 class="text-xl font-bold text-center">Sexualidade e Prevenção</h2>
+                
+                <div class="w-10"></div> 
+            </header>
+            
+            <main class="flex-grow p-6 space-y-6 overflow-y-auto bg-gray-50">
+                <div class="bg-red-50 rounded-lg border-l-4 border-red-500 p-4 shadow">
+                    <h3 class="font-bold text-lg text-red-800">O Ciclo Não é Contraceptivo! (Alerta)</h3>
+                    <div class="mt-3 text-red-700 space-y-2">
+                        <p><strong>Mito:</strong> O ciclo menstrual regular é confiável para evitar gravidez.</p>
+                        <p><strong>Verdade:</strong> O corpo adolescente é irregular! Não use o app como um calendário contraceptivo. A única forma segura de evitar gravidez é o uso consistente de métodos.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-verde-100">
+                    <h3 class="p-4 bg-cor-verde-50 text-cor-verde-800 font-bold text-lg">Prevenção de ISTs/Aids</h3>
+                    <p class="p-4 text-gray-700 leading-relaxed">A camisinha (masculina ou feminina) é o único método que evita as Infecções Sexualmente Transmissíveis (ISTs) e ainda ajuda a evitar gravidez. Você pode conseguir camisinhas de graça na enfermaria da escola ou no posto de saúde.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-verde-100">
+                    <h3 class="p-4 bg-cor-verde-50 text-cor-verde-800 font-bold text-lg">Métodos Contraceptivos</h3>
+                    <p class="p-4 text-gray-700 leading-relaxed">Se você está pensando em usar um método (pílula, injetável, implante), venha conversar! O enfermeiro pode te dar o primeiro aconselhamento e te encaminhar para o serviço de saúde. Sua escolha é importante e precisa de acompanhamento profissional.</p>
+                </div>
+            </main>
+        </div>
+
+        <div id="tela-modulo-5" class="tela">
+            <header class="p-4 bg-cor-laranja-100 text-cor-laranja-800 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                <div class="w-10"> 
+                    <button onclick="mostrarTela('tela-inicio')" class="p-2 rounded-full hover:bg-cor-laranja-200 transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <h2 class="text-xl font-bold text-center">Onde Buscar Ajuda</h2>
+                
+                <div class="w-10"></div> 
+            </header>
+            
+            <main class="flex-grow p-6 space-y-6 overflow-y-auto bg-gray-50">
+                <div class="bg-white rounded-lg shadow overflow-hidden border border-cor-laranja-200">
+                    <h3 class="p-4 bg-cor-laranja-50 text-cor-laranja-800 font-bold text-lg">Não Está Sozinha! Onde Buscar Ajuda?</h3>
+                    <ul class="p-4 text-gray-700 space-y-4">
+                        <li>
+                            <strong>Seu Enfermeiro(a) Escolar:</strong>
+                            <p class="mt-1">Para perguntas sobre seu ciclo, cólicas, métodos contraceptivos, e aconselhamento sobre ISTs. Ele/ela é o seu <strong>primeiro ponto de apoio</strong> e pode te orientar.</p>
+                        </li>
+                        <li>
+                            <strong>Posto de Saúde/UBS:</strong>
+                            <p class="mt-1">Local de acesso gratuito a camisinhas, testes rápidos, pílula do dia seguinte (se necessário) e para iniciar o uso de métodos contraceptivos com acompanhamento médico.</p>
+                        </li>
+                        <li>
+                            <strong>Psicólogo(a):</strong>
+                            <p class="mt-1">Para suporte emocional, lidar com estresse, ansiedade e em casos de TDPM (Transtorno Disfórico Pré-Menstrual) ou questões sobre sexualidade e relacionamentos.</p>
+                        </li>
+                    </ul>
+                </div>
+            </main>
+        </div>
+
+    </div>
+
+    <script>
+        function mostrarTela(idTela) {
+            document.querySelectorAll('.tela').forEach(tela => {
+                tela.classList.remove('ativa');
+            });
+            
+            const telaAlvo = document.getElementById(idTela);
+            if (telaAlvo) {
+                telaAlvo.classList.add('ativa');
+                
+                const conteudoPrincipal = telaAlvo.querySelector('main');
+                if (conteudoPrincipal) {
+                    conteudoPrincipal.scrollTo(0, 0);
+                }
+            }
+        }
+
+        tailwind.config = {
+          theme: {
+            extend: {
+              fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+              },
+              colors: {
+                'cor-vermelho': {
+                  DEFAULT: '#D91438',
+                  50: '#FDF0F2',
+                  100: '#FBE2E7',
+                  200: '#F8C6CE',
+                  700: '#C21131',
+                  800: '#D91438',
+                },
+                'cor-magenta': {
+                  DEFAULT: '#BF046B',
+                  50: '#F9ECF4',
+                  100: '#F5D9E9',
+                  200: '#EDB4D5',
+                  700: '#AB035F',
+                  800: '#BF046B',
+                },
+                'cor-rosa': {
+                  DEFAULT: '#F2059F',
+                  50: '#FEECF8',
+                  100: '#FDD9F2',
+                  200: '#FBB4E7',
+                  700: '#BF047C',
+                  800: '#D9048E', 
+                },
+                'cor-verde': {
+                  DEFAULT: '#81BF63',
+                  50: '#F4F9F1',
+                  100: '#E9F3E3',
+                  200: '#D3E7CA',
+                  700: '#73AB59',
+                  800: '#629B4B', 
+                },
+                'cor-laranja': {
+                  DEFAULT: '#F29D35',
+                  50: '#FEF6EC',
+                  100: '#FDEED7',
+                  200: '#FBDDB6',
+                  700: '#D98C2F',
+                  800: '#B57628', 
+                }
+              }
+            }
+          }
+        }
+    </script>
+</body>
+</html>
+
